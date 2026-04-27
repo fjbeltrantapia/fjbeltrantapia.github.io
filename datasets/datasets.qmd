@@ -62,3 +62,16 @@ Example of source material and literacy rates, 1860.
 - Beltrán Tapia, F. J. and Martínez-Galarraga, J. (2018), [Inequality and education in pre-industrial economies: Evidence from Spain](https://doi.org/10.1016/j.eeh.2017.12.003), *Explorations in Economic History* 69 (2018): 81–101.
 
 - Beltrán Tapia, F. J. and Gallego-Martínez, D. (2020), [What explains the missing girls in 19th-century Spain?](https://doi.org/10.1111/ehr.12772), *Economic History Review* 73, 1 (2020): 59–77.
+
+<!--
+----
+
+#### [Literacy in Spain, 1860-1970]{.underline}
+
+Provincial-level information on literacy rates
+
+Municipios por provincia en los censos 1860, 1900 y 1930. Tasa de alfabetización nacional por sexo según los censos de 1860, 1977, 1887, 1900, 1910, 1920, 1930 y 1970.
+
+https://repositorio.bde.es/handle/123456789/42906 
+
+-->
