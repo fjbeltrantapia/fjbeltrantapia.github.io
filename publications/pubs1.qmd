@@ -4,7 +4,7 @@ title: "Gender discrimination early in life (missing girls)"
 
 [Culture, economic stress and missing girls](../papers/sr-culture-2024.pdf){target="_blank"} (Working Paper with Viktor Malein and Tamar Matiashvili)
 
-[Society, economy and missing girls in 18th-century Spain](papers/sr-floridablanca.pdf){target="_blank"}, *The History of the Family* (2026) (with Alfonso Díez-Minguela and Julio Martínez-Galarraga)
+[Society, economy and missing girls in 18th-century Spain](../papers/sr-floridablanca.pdf){target="_blank"}, *The History of the Family* (2026) (with Alfonso Díez-Minguela and Julio Martínez-Galarraga)
 
 [Pre-natal care, son preference and the sex ratio at birth](../papers/prenatal-care-2025.pdf){target="_blank"}, *Demography* 62, 1 (2025): 211–236 (with Rebeca Echavarri)
 
