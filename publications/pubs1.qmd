@@ -32,7 +32,7 @@ title: "Gender discrimination early in life (missing girls)"
 
 [Son preference, gender discrimination and missing girls in rural Spain, 1750-1950](../papers/son-preference-2021.pdf){target="_blank"}, *Population and Development Review* 47, 3 (2021): 665–687 (with Francisco Marco-Gracia).
 
-[Sex ratios and missing girls in late-19th-century Europe](../papers/sr-europe-2019.pdf){target="_blank"} (Working Paper).
+[Sex ratios and missing girls in late-19th-century Europe](../papers/sex-ratios-europe-2019.pdf){target="_blank"} (Working Paper).
 
 [What explains the missing girls in 19th-century Spain?](../papers/explaining-missing-girls-2020.pdf){target="_blank"}, *Economic History Review* 73, 1 (2020): 59–77 (with Domingo Gallego-Martínez).
 
