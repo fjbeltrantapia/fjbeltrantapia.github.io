@@ -28,7 +28,7 @@ My [teaching](teaching/teaching.html) seeks to promote the use of quantitative a
 :::
 
 :::{.column-body}
-[What was in a name? Culture, naming practices and literacy](papers/names-education-2024.pdf){target="_blank"} (Working Paper with Francisco J. Marco-Gracia)
+[What was in a name? Tradition, naming practices and education in the past](papers/tradition-education-2026.pdf){target="_blank"}, *The Economic History Review* (2026) (with Francisco J. Marco-Gracia)
 
 [Culture, economic stress and missing girls](papers/sr-culture-2024.pdf){target="_blank"} (Working Paper with Viktor Malein and Tamar Matiashvili)
 
